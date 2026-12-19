@@ -1,4 +1,4 @@
 Contact: mailto:mathematiquesdesintentions@gmail.com
 Expires: 2027-12-31T00:00:00.000Z
 Preferred-Languages: fr, en
-Canonical: https://mathematiquesdesintentions.sites.timlab.site/.well-known/security.txt
+Canonical: https://mathematics-of-intentions-ds1d.vercel.app/.well-known/security.txt

@@ -78,4 +78,4 @@ Allow: /
 User-agent: Diffbot
 Allow: /
 
-Sitemap: https://mathematiquesdesintentions.sites.timlab.site/sitemap.xml
+Sitemap: https://mathematics-of-intentions-ds1d.vercel.app/sitemap.xml
