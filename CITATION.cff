@@ -9,10 +9,10 @@ authors:
   - family-names: Splane
     given-names: Kionga Timothée
     email: mathematiquesdesintentions@gmail.com
-    website: "https://VOTRE-DOMAINE/auteur.html"
+    website: "https://mathematiquesdesintentions.sites.timlab.site/auteur.html"
 abstract: "L’intention est définie comme un sextuplet I = (A, E, C, D, K, R) (actions, entités, contexte, conditions, connaissances, relations) et étudiée comme objet mathématique : algèbre, distances, graphes, probabilités, logique, optimisation, complexité, catégories."
 keywords: [intention, Mathématiques des Intentions, objectivité structurelle]
-url: "https://VOTRE-DOMAINE/livre.html"
+url: "https://mathematiquesdesintentions.sites.timlab.site/livre.html"
 identifiers:
   - type: doi
     value: 10.5281/zenodo.25223769

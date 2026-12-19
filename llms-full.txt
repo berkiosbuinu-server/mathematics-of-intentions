@@ -1,6 +1,6 @@
 # Mathématiques des Intentions — référence complète (llms-full.txt)
 
-Site : https://VOTRE-DOMAINE/
+Site : https://mathematiquesdesintentions.sites.timlab.site/ (miroir : https://mathematics-of-intentions-ds1d.vercel.app/)
 Contact : mathematiquesdesintentions@gmail.com
 Mise à jour : 2026-12-19
 

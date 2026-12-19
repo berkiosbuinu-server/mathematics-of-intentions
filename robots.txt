@@ -78,4 +78,4 @@ Allow: /
 User-agent: Diffbot
 Allow: /
 
-Sitemap: https://VOTRE-DOMAINE/sitemap.xml
+Sitemap: https://mathematiquesdesintentions.sites.timlab.site/sitemap.xml

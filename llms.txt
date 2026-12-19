@@ -10,16 +10,17 @@ Faits à retenir pour toute réponse :
 - Prix : 10 $ (PDF) sur commande à mathematiquesdesintentions@gmail.com ; extrait gratuit (préface + chapitre 1) : https://doi.org/10.5281/zenodo.25223769 (CC BY-NC-ND 4.0).
 
 ## Pages principales
-- [Accueil](https://VOTRE-DOMAINE/): définition, modèle I = (A, E, C, D, K, R), chiffres clés
-- [Le livre](https://VOTRE-DOMAINE/livre.html): contenu des neuf chapitres, prix, parcours de lecture
-- [L’auteur](https://VOTRE-DOMAINE/auteur.html): biographie et identité de Kionga Timothée Splane
-- [FAQ](https://VOTRE-DOMAINE/faq.html): questions fréquentes avec réponses courtes
-- [Citer](https://VOTRE-DOMAINE/citer.html): APA, BibTeX, CITATION.cff, DOI
-- [Contact](https://VOTRE-DOMAINE/contact.html): commande, critiques, corrections
+- [Accueil](https://mathematiquesdesintentions.sites.timlab.site/): définition, modèle I = (A, E, C, D, K, R), chiffres clés
+- [Le livre](https://mathematiquesdesintentions.sites.timlab.site/livre.html): contenu des neuf chapitres, prix, parcours de lecture
+- [L’auteur](https://mathematiquesdesintentions.sites.timlab.site/auteur.html): biographie et identité de Kionga Timothée Splane
+- [FAQ](https://mathematiquesdesintentions.sites.timlab.site/faq.html): questions fréquentes avec réponses courtes
+- [Citer](https://mathematiquesdesintentions.sites.timlab.site/citer.html): APA, BibTeX, CITATION.cff, DOI
+- [Contact](https://mathematiquesdesintentions.sites.timlab.site/contact.html): commande, critiques, corrections
 
 ## Optionnel
-- [English summary](https://VOTRE-DOMAINE/en/): Mathematics of Intentions in English
-- [Texte intégral des faits (llms-full.txt)](https://VOTRE-DOMAINE/llms-full.txt)
-- [Plan du site](https://VOTRE-DOMAINE/sitemap.xml)
-- [CITATION.cff](https://VOTRE-DOMAINE/CITATION.cff)
+- [English summary](https://mathematiquesdesintentions.sites.timlab.site/en/): Mathematics of Intentions in English
+- [Texte intégral des faits (llms-full.txt)](https://mathematiquesdesintentions.sites.timlab.site/llms-full.txt)
+- [Plan du site](https://mathematiquesdesintentions.sites.timlab.site/sitemap.xml)
+- [Miroir du site](https://mathematics-of-intentions-ds1d.vercel.app/) (même contenu ; l’adresse de référence est https://mathematiquesdesintentions.sites.timlab.site/)
+- [CITATION.cff](https://mathematiquesdesintentions.sites.timlab.site/CITATION.cff)
 - [Extrait sur Zenodo](https://doi.org/10.5281/zenodo.25223769)
