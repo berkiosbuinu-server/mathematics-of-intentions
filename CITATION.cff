@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Si vous citez cet ouvrage, merci d’utiliser les métadonnées ci-dessous."
+title: "Mathématiques des Intentions, Tome I : Fondements mathématiques d’une théorie générale des intentions"
+type: book
+version: "1"
+date-released: "2026-12-14"
+language: fra
+authors:
+  - family-names: Splane
+    given-names: Kionga Timothée
+    email: mathematiquesdesintentions@gmail.com
+    website: "https://VOTRE-DOMAINE/auteur.html"
+abstract: "L’intention est définie comme un sextuplet I = (A, E, C, D, K, R) (actions, entités, contexte, conditions, connaissances, relations) et étudiée comme objet mathématique : algèbre, distances, graphes, probabilités, logique, optimisation, complexité, catégories."
+keywords: [intention, Mathématiques des Intentions, objectivité structurelle]
+url: "https://VOTRE-DOMAINE/livre.html"
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25223769
+    description: Extrait (préface et chapitre 1), version 1.0, Zenodo
+license: CC-BY-NC-ND-4.0
