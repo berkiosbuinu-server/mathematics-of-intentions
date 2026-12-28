@@ -1,38 +1,45 @@
-# Chapitre 4, leçon 1 : Graphes d’intentions
+# Chapitre 4, leçon 1 : Lire un graphe d’intentions
 
-## Objectifs
-À la fin de la leçon (environ 90 minutes), l’apprenant saura : représenter des intentions et leurs liens.
+## Objectif et compétence
+À la fin, tu sauras représenter des intentions par des points reliés, et justifier ta réponse sur un cas réel.
 
-## Compétence visée
-Construire un graphe de compatibilité et de précédence.
+## Le saviez-vous ?
+La somme des degrés d’un graphe vaut deux fois le nombre d’arêtes.
 
-## Situation-problème
-Un comité doit ordonner les tâches d’une campagne.
+## Explication
+Un **graphe** a des **sommets** (ici les intentions) et des liens. Un lien sans sens est une **arête** ; un lien fléché est un **arc**. Le **degré** d’un sommet est le nombre d’arêtes qui le touchent.
 
-## L’essentiel
-Les sommets sont des intentions, les arêtes des relations. La compatibilité deux à deux ne garantit pas la compatibilité de l’ensemble.
+Plusieurs graphes sont possibles : précision, compatibilité, conflit, proximité, précédence. La précédence doit être **déclarée** par celui qui connaît le domaine.
 
-## Déroulement
-1. Découvrir la situation et dire ce que l’on sait déjà (15 min).
-2. Chercher en petits groupes (25 min).
-3. Mettre en commun et formaliser (25 min).
-4. Faire l’activité, puis la transférer à un cas personnel (25 min).
+## À retenir
+**Toujours dire ce que signifie un lien.**
 
-## Activité
-Adm(I1)={a,b}, Adm(I2)={b,c}, Adm(I3)={a,c}. Les trois sont-elles compatibles ensemble ?
+## Si quelqu’un te demande : « que veut dire ce trait ? »
+Voici la relation précise qu’il représente.
 
-## Application dans la vie quotidienne
-Planifier des travaux ou un événement. Choisissez un cas vécu et traitez-le avec la notion de la leçon.
+## Que feras-tu ?
+Un schéma a des flèches sans légende. Que demandes-tu ?
 
-## Compétences transversales
-Organisation, vision d’ensemble, travail d’équipe.
+## Exercices résolus
 
-## Évaluation
-| Critère | Acquis | En cours | Non acquis |
-|---|---|---|---|
-| Comprendre la situation | | | |
-| Appliquer la notion | | | |
-| Justifier la réponse | | | |
+**Exercice 1.** Un graphe a 3 arêtes. Quelle est la somme des degrés ?
 
-## Corrigé
-Chaque paire oui, les trois non.
+*Solution :* 6.
+
+**Exercice 2.** « A doit être fait avant B » : arête ou arc ?
+
+*Solution :* Un arc de A vers B.
+
+## Exercices à résoudre
+
+1. Dessine 4 intentions et leurs liens.
+2. Somme des degrés avec 7 arêtes ?
+3. Cite une relation sans sens.
+
+## Dans la vie quotidienne et compétences transversales
+Applique la leçon à une décision de famille, d’école ou de travail, en petit groupe. Tu exerces l’écoute, l’esprit critique, la coopération et l’expression claire.
+
+## Je m’évalue
+- Je peux l’expliquer avec mes propres mots.
+- Je peux résoudre un exercice sans aide.
+- Je peux l’appliquer à un cas vécu.

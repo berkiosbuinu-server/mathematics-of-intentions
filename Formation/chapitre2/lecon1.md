@@ -1,38 +1,51 @@
-# Chapitre 2, leçon 1 : Algèbre des intentions
+# Chapitre 2, leçon 1 : Combiner et enrichir des intentions
 
-## Objectifs
-À la fin de la leçon (environ 90 minutes), l’apprenant saura : composer deux intentions ; repérer une incompatibilité.
+## Objectif et compétence
+À la fin, tu sauras réunir des intentions et ajouter une exigence, un fait ou un lien, et justifier ta réponse sur un cas réel.
 
-## Compétence visée
-Combiner les demandes de plusieurs personnes.
+## Le saviez-vous ?
+L’algèbre du chapitre a plusieurs sortes d’opérateurs : certains transforment une intention, d’autres cherchent ou prévoient.
 
-## Situation-problème
-Deux membres d’une famille posent chacun leurs conditions pour un repas.
+## Explication
+**Composer entre contextes (I ⊕ J)** : on réunit les éléments et on garde les états communs aux deux contextes. Ce n’est possible que si les contextes ont au moins un état en commun. Alors Adm(I ⊕ J) = Adm(I) ∩ Adm(J).
 
-## L’essentiel
-La composition I ⊔ J réunit les exigences (même contexte). Elle restreint les états : Adm(I ⊔ J) = Adm(I) ∩ Adm(J).
+**Enrichir** une intention :
 
-## Déroulement
-1. Découvrir la situation et dire ce que l’on sait déjà (15 min).
-2. Chercher en petits groupes (25 min).
-3. Mettre en commun et formaliser (25 min).
-4. Faire l’activité, puis la transférer à un cas personnel (25 min).
+- REQUIRE ajoute une condition.
+- LEARN ajoute une connaissance.
+- RELATE ajoute une relation (et les entités reliées).
 
-## Activité
-Adm(I) = {riz, fufu} et Adm(J) = {fufu, pain}. Que donne la composition ?
+L’ordre de ces ajouts ne change rien, et ajouter deux fois la même chose ne change rien.
 
-## Application dans la vie quotidienne
-Organiser un repas, une réunion, une sortie. Choisissez un cas vécu et traitez-le avec la notion de la leçon.
+## À retenir
+**Enrichir n’augmente jamais le nombre d’états admissibles.**
 
-## Compétences transversales
-Coopération, négociation, écoute.
+## Si quelqu’un te demande : « qu’est-ce qui change si j’ajoute une exigence ? »
+Tu gardes les mêmes solutions ou tu en perds ; tu n’en gagnes pas.
 
-## Évaluation
-| Critère | Acquis | En cours | Non acquis |
-|---|---|---|---|
-| Comprendre la situation | | | |
-| Appliquer la notion | | | |
-| Justifier la réponse | | | |
+## Que feras-tu ?
+Ta famille ajoute une exigence à un projet de voyage. Comment vérifies-tu son effet ?
 
-## Corrigé
-{fufu}.
+## Exercices résolus
+
+**Exercice 1.** Adm(I) = {a, b, c}. La nouvelle condition est vraie en {b, d}. Que reste-t-il ?
+
+*Solution :* {b}.
+
+**Exercice 2.** Les contextes sont {lundi, mardi} et {mardi, jeudi}. Peut-on composer ?
+
+*Solution :* Oui : le contexte commun est {mardi}.
+
+## Exercices à résoudre
+
+1. Contextes {matin} et {soir} : peut-on composer ?
+2. Adm(I) = {1, 2} et Adm(J) = {2, 3} dans le même contexte. Calcule Adm(I ⊕ J).
+3. Donne un exemple de REQUIRE et un de LEARN.
+
+## Dans la vie quotidienne et compétences transversales
+Applique la leçon à une décision de famille, d’école ou de travail, en petit groupe. Tu exerces l’écoute, l’esprit critique, la coopération et l’expression claire.
+
+## Je m’évalue
+- Je peux l’expliquer avec mes propres mots.
+- Je peux résoudre un exercice sans aide.
+- Je peux l’appliquer à un cas vécu.

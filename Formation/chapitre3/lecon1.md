@@ -1,38 +1,49 @@
-# Chapitre 3, leçon 1 : Distances et espaces d’intentions
+# Chapitre 3, leçon 1 : Mesurer l’écart : qu’est-ce qu’une distance ?
 
-## Objectifs
-À la fin de la leçon (environ 90 minutes), l’apprenant saura : comparer deux ensembles de conditions.
+## Objectif et compétence
+À la fin, tu sauras reconnaître une distance, et justifier ta réponse sur un cas réel.
 
-## Compétence visée
-Mesurer la proximité entre deux demandes.
+## Le saviez-vous ?
+L’inégalité triangulaire interdit que I soit loin de H si I est proche de J et J proche de H.
 
-## Situation-problème
-Deux clients formulent des demandes proches : peut-on les servir ensemble ?
+## Explication
+Une **distance** est un nombre qui mesure l’écart. Elle suit trois règles :
 
-## L’essentiel
-Une distance mesure l’écart. Exemple : distance de Jaccard = 1 − (éléments communs / éléments au total). Des mots proches ne garantissent pas des états proches.
+1. Elle vaut 0 seulement si les deux objets sont identiques.
+2. Elle est la même dans les deux sens.
+3. Le trajet direct n’est jamais plus long qu’un détour (inégalité triangulaire).
 
-## Déroulement
-1. Découvrir la situation et dire ce que l’on sait déjà (15 min).
-2. Chercher en petits groupes (25 min).
-3. Mettre en commun et formaliser (25 min).
-4. Faire l’activité, puis la transférer à un cas personnel (25 min).
+Si deux objets différents peuvent être à 0, on parle de **pseudo-distance**.
 
-## Activité
-Calculez la distance entre {d1, d2} et {d2, d3}.
+## À retenir
+**Trois règles : identité, symétrie, triangle.**
 
-## Application dans la vie quotidienne
-Comparer des offres ou des candidatures. Choisissez un cas vécu et traitez-le avec la notion de la leçon.
+## Si quelqu’un te demande : « pourquoi ne pas donner une note au hasard ? »
+Parce qu’une distance obéit à des règles qui permettent de raisonner.
 
-## Compétences transversales
-Jugement, rigueur, prise de décision.
+## Que feras-tu ?
+Une application dit que A est à 1 de B, B à 1 de C et A à 5 de C. Que réponds-tu ?
 
-## Évaluation
-| Critère | Acquis | En cours | Non acquis |
-|---|---|---|---|
-| Comprendre la situation | | | |
-| Appliquer la notion | | | |
-| Justifier la réponse | | | |
+## Exercices résolus
 
-## Corrigé
-1 − 1/3 = 2/3.
+**Exercice 1.** d(a,b) = 2 et d(b,c) = 3. Quelle est la plus grande valeur possible de d(a,c) ?
+
+*Solution :* 5.
+
+**Exercice 2.** d(a,b) = 4 et d(b,a) = 2. Est-ce une distance ?
+
+*Solution :* Non : elle n’est pas symétrique.
+
+## Exercices à résoudre
+
+1. d(a,b) = 1, d(b,c) = 1, d(a,c) = 3 : quelle règle est violée ?
+2. Donne un exemple de distance dans ta ville.
+3. Explique la différence avec une pseudo-distance.
+
+## Dans la vie quotidienne et compétences transversales
+Applique la leçon à une décision de famille, d’école ou de travail, en petit groupe. Tu exerces l’écoute, l’esprit critique, la coopération et l’expression claire.
+
+## Je m’évalue
+- Je peux l’expliquer avec mes propres mots.
+- Je peux résoudre un exercice sans aide.
+- Je peux l’appliquer à un cas vécu.
