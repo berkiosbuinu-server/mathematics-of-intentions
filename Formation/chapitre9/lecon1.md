@@ -1,38 +1,45 @@
-# Chapitre 9, leçon 1 : Catégories, conjectures et problèmes ouverts
+# Chapitre 9, leçon 1 : Des objets et des flèches
 
-## Objectifs
-À la fin de la leçon (environ 90 minutes), l’apprenant saura : décrire des transformations ; distinguer théorème et conjecture.
+## Objectif et compétence
+À la fin, tu sauras décrire une catégorie avec des objets et des flèches, et justifier ta réponse sur un cas réel.
 
-## Compétence visée
-Questionner un modèle et formuler une hypothèse testable.
+## Le saviez-vous ?
+Une flèche n’est pas forcément une machine : elle peut être une comparaison ou une preuve.
 
-## Situation-problème
-Deux services reçoivent la même demande avec des vocabulaires différents.
+## Explication
+Une **catégorie** contient des **objets** et des **flèches**. Deux flèches qui se suivent se composent ; chaque objet a une flèche identité ; la façon de regrouper les compositions ne change rien.
 
-## L’essentiel
-Une catégorie étudie des objets, leurs flèches et la composition de celles-ci. Un théorème est démontré ; une conjecture attend une preuve.
+Exemple : les intentions sont les objets ; une flèche I → J indique que J raffine I par le sens.
 
-## Déroulement
-1. Découvrir la situation et dire ce que l’on sait déjà (15 min).
-2. Chercher en petits groupes (25 min).
-3. Mettre en commun et formaliser (25 min).
-4. Faire l’activité, puis la transférer à un cas personnel (25 min).
+## À retenir
+**Objets, flèches, composition, identité.**
 
-## Activité
-Si J raffine I et H raffine J, que dire de H et I ? Pourquoi ?
+## Si quelqu’un te demande : « à quoi sert une catégorie ? »
+À étudier ce qui se conserve quand on passe d’un objet à un autre.
 
-## Application dans la vie quotidienne
-Traduire une consigne entre métiers. Choisissez un cas vécu et traitez-le avec la notion de la leçon.
+## Que feras-tu ?
+Ton parcours scolaire a des étapes. Quelles sont les flèches ?
 
-## Compétences transversales
-Curiosité, créativité, apprentissage autonome.
+## Exercices résolus
 
-## Évaluation
-| Critère | Acquis | En cours | Non acquis |
-|---|---|---|---|
-| Comprendre la situation | | | |
-| Appliquer la notion | | | |
-| Justifier la réponse | | | |
+**Exercice 1.** A → B et B → C : quelle composition ?
 
-## Corrigé
-H raffine I : les inclusions sont transitives.
+*Solution :* A → C.
+
+**Exercice 2.** Quelle flèche relie A à lui-même dans tous les cas ?
+
+*Solution :* L’identité.
+
+## Exercices à résoudre
+
+1. Dessine trois objets et leurs flèches.
+2. Donne une flèche qui n’est pas un calcul.
+3. Qu’est-ce que composer ?
+
+## Dans la vie quotidienne et compétences transversales
+Applique la leçon à une décision de famille, d’école ou de travail, en petit groupe. Tu exerces l’écoute, l’esprit critique, la coopération et l’expression claire.
+
+## Je m’évalue
+- Je peux l’expliquer avec mes propres mots.
+- Je peux résoudre un exercice sans aide.
+- Je peux l’appliquer à un cas vécu.

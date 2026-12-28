@@ -1,38 +1,43 @@
-# Chapitre 7, leçon 1 : Calcul différentiel et optimisation
+# Chapitre 7, leçon 1 : Permis d’abord, coût ensuite
 
-## Objectifs
-À la fin de la leçon (environ 90 minutes), l’apprenant saura : évaluer coûts et valeurs ; choisir sous budget.
+## Objectif et compétence
+À la fin, tu sauras séparer ce qui est permis de ce qui est moins cher, et justifier ta réponse sur un cas réel.
 
-## Compétence visée
-Optimiser un choix sous contrainte.
+## Le saviez-vous ?
+Une interdiction transformée en simple amende peut être enfreinte si le gain paraît assez grand.
 
-## Situation-problème
-Que financer avec un budget limité ?
+## Explication
+**Optimiser**, c’est chercher la meilleure solution. On procède en deux temps : d’abord garder les solutions **admissibles** (les conditions), ensuite les classer par **coût**. Plusieurs solutions peuvent être les meilleures.
 
-## L’essentiel
-Le problème du sac à dos : maximiser la valeur sans dépasser le budget. Le meilleur élément isolé n’est pas toujours dans la meilleure combinaison.
+## À retenir
+**Filtrer, puis classer.**
 
-## Déroulement
-1. Découvrir la situation et dire ce que l’on sait déjà (15 min).
-2. Chercher en petits groupes (25 min).
-3. Mettre en commun et formaliser (25 min).
-4. Faire l’activité, puis la transférer à un cas personnel (25 min).
+## Si quelqu’un te demande : « pourquoi ne pas prendre le moins cher ? »
+Parce qu’il ne respecte pas une condition obligatoire.
 
-## Activité
-Budget 10. A : coût 6, valeur 8 ; B : coût 5, valeur 6 ; C : coût 5, valeur 6. Que choisir ?
+## Que feras-tu ?
+Une offre très bon marché ignore la sécurité. Que fais-tu ?
 
-## Application dans la vie quotidienne
-Gérer un budget familial ou associatif. Choisissez un cas vécu et traitez-le avec la notion de la leçon.
+## Exercices résolus
 
-## Compétences transversales
-Gestion, anticipation, responsabilité.
+**Exercice 1.** Coûts : A 3 (interdit), B 5, C 7. Choisir.
 
-## Évaluation
-| Critère | Acquis | En cours | Non acquis |
-|---|---|---|---|
-| Comprendre la situation | | | |
-| Appliquer la notion | | | |
-| Justifier la réponse | | | |
+*Solution :* B.
 
-## Corrigé
-B et C (valeur 12).
+**Exercice 2.** B et C coûtent 5, tous deux permis. Un seul meilleur ?
+
+*Solution :* Non, deux.
+
+## Exercices à résoudre
+
+1. A 4, B 2 (interdit), C 6 : choix ?
+2. Cite une condition non négociable.
+3. Si rien n’est permis, que dis-tu ?
+
+## Dans la vie quotidienne et compétences transversales
+Applique la leçon à une décision de famille, d’école ou de travail, en petit groupe. Tu exerces l’écoute, l’esprit critique, la coopération et l’expression claire.
+
+## Je m’évalue
+- Je peux l’expliquer avec mes propres mots.
+- Je peux résoudre un exercice sans aide.
+- Je peux l’appliquer à un cas vécu.

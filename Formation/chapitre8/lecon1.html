@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Complexité, calculabilité et complétude — Formation</title>
+<title>Quand le nombre de cas explose — Formation</title>
 <meta name="author" content="Kionga Timothée Splane">
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
 <link rel="canonical" href="https://mathematics-of-intentions-ds1d.vercel.app/Formation/chapitre8/lecon1.html">
@@ -27,62 +27,39 @@
 </head>
 <body>
 <a class="skip" href="#contenu">Aller au contenu</a>
-<header class="top"><div class="w bar"><a class="brand" href="/">Mathématiques des Intentions</a><nav aria-label="Navigation principale"><a href="/">Accueil</a><a href="/livre.html">Le livre</a><a href="/auteur.html">L’auteur</a><a href="/formation.html" aria-current="page">Formation</a><a href="/faq.html">FAQ</a><a href="/citer.html">Citer</a><a href="/contact.html">Contact</a><a href="/en/">English</a></nav></div></header>
-<main id="contenu" class="w"><p><a href="/formation.html">← Formation</a> · <a href="lecon1.md" download>Télécharger (.md)</a></p><h1>Chapitre 8, leçon 1 : Complexité, calculabilité et complétude</h1>
-<h2>Objectifs</h2>
-<p>À la fin de la leçon (environ 90 minutes), l’apprenant saura : estimer la taille d’une recherche ; connaître les limites.</p>
-<h2>Compétence visée</h2>
-<p>Choisir une méthode adaptée à la taille du problème.</p>
-<h2>Situation-problème</h2>
-<p>Peut-on tester toutes les combinaisons possibles ?</p>
-<h2>L’essentiel</h2>
-<p>Avec n choix oui/non, il y a 2^n combinaisons. Certains problèmes sont très coûteux, d’autres indécidables.</p>
-<h2>Déroulement</h2>
+<header class="top"><div class="w bar"><a class="brand" href="/">Mathématiques des Intentions</a><nav aria-label="Navigation principale"><a href="/">Accueil</a><a href="/livre.html">Le livre</a><a href="/auteur.html">L’auteur</a><a href="/formation.html">Formation</a><a href="/faq.html">FAQ</a><a href="/citer.html">Citer</a><a href="/contact.html">Contact</a><a href="/en/">English</a></nav></div></header>
+<main id="contenu" class="w"><p><a href="/formation.html">← Formation</a> · <a href="lecon1.md" download>Télécharger (.md)</a></p><h1>Chapitre 8, leçon 1 : Quand le nombre de cas explose</h1>
+<h2>Objectif et compétence</h2>
+<p>À la fin, tu sauras estimer le nombre d’états possibles, et justifier ta réponse sur un cas réel.</p>
+<h2>Le saviez-vous ?</h2>
+<p>Quarante questions oui/non décrivent plus de mille milliards de situations.</p>
+<h2>Explication</h2>
+<p>Avec n questions oui/non, il y a <strong>2 puissance n</strong> états. Si la liste des états est déjà écrite, on peut la parcourir. La difficulté vient des écritures <strong>courtes</strong> (des formules) qui représentent énormément d’états.</p>
+<h2>À retenir</h2>
+<p><strong>Une petite description peut cacher un très grand nombre de cas.</strong></p>
+<h2>Si quelqu’un te demande : « pourquoi ne pas tout essayer ? »</h2>
+<p>Parce que le nombre de cas double à chaque nouvelle question.</p>
+<h2>Que feras-tu ?</h2>
+<p>Ton formulaire ajoute 10 cases. Quel effet sur les combinaisons ?</p>
+<h2>Exercices résolus</h2>
+<p><strong>Exercice 1.</strong> n = 5 : combien d’états ?</p>
+<p><em>Solution :</em> 32.</p>
+<p><strong>Exercice 2.</strong> On ajoute une question. Que devient le nombre ?</p>
+<p><em>Solution :</em> Il double.</p>
+<h2>Exercices à résoudre</h2>
 <ol>
-<li>Découvrir la situation et dire ce que l’on sait déjà (15 min).</li>
-<li>Chercher en petits groupes (25 min).</li>
-<li>Mettre en commun et formaliser (25 min).</li>
-<li>Faire l’activité, puis la transférer à un cas personnel (25 min).</li>
+<li>n = 8 : combien ?</li>
+<li>Combien d’états en plus entre n = 10 et n = 11 ?</li>
+<li>Trouve une situation à nombreuses combinaisons.</li>
 </ol>
-<h2>Activité</h2>
-<p>Combien de combinaisons pour n = 10, puis n = 20 ?</p>
-<h2>Application dans la vie quotidienne</h2>
-<p>Horaires, tournées, affectations. Choisissez un cas vécu et traitez-le avec la notion de la leçon.</p>
-<h2>Compétences transversales</h2>
-<p>Réalisme, stratégie, persévérance.</p>
-<h2>Évaluation</h2>
-<table>
-<thead>
-<tr>
-<th>Critère</th>
-<th>Acquis</th>
-<th>En cours</th>
-<th>Non acquis</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Comprendre la situation</td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td>Appliquer la notion</td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td>Justifier la réponse</td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-</tbody>
-</table>
-<h2>Corrigé</h2>
-<p>1 024 ; 1 048 576.</p></main>
+<h2>Dans la vie quotidienne et compétences transversales</h2>
+<p>Applique la leçon à une décision de famille, d’école ou de travail, en petit groupe. Tu exerces l’écoute, l’esprit critique, la coopération et l’expression claire.</p>
+<h2>Je m’évalue</h2>
+<ul>
+<li>Je peux l’expliquer avec mes propres mots.</li>
+<li>Je peux résoudre un exercice sans aide.</li>
+<li>Je peux l’appliquer à un cas vécu.</li>
+</ul></main>
 <footer><div class="w">
 <p><strong>Mathématiques des Intentions</strong> · Kionga Timothée Splane · <a href="mailto:mathematiquesdesintentions@gmail.com">mathematiquesdesintentions@gmail.com</a></p>
 <p><a href="/sitemap.xml">Plan du site (sitemap)</a> · <a href="/llms.txt">llms.txt</a> · <a href="/citer.html">Citer</a> · <a href="/contact.html">Contact</a></p>

@@ -1,38 +1,52 @@
-# Chapitre 6, leçon 1 : Logique intentionnelle et preuve
+# Chapitre 6, leçon 1 : Écrire une exigence avec précision
 
-## Objectifs
-À la fin de la leçon (environ 90 minutes), l’apprenant saura : distinguer connu, exclu et ouvert ; appliquer une règle.
+## Objectif et compétence
+À la fin, tu sauras écrire une exigence avec des formules simples, et justifier ta réponse sur un cas réel.
 
-## Compétence visée
-Justifier une conclusion par un raisonnement vérifiable.
+## Le saviez-vous ?
+Deux phrases différentes peuvent être logiquement équivalentes.
 
-## Situation-problème
-Un dossier d’inscription est-il complet ?
+## Explication
+On nomme des énoncés vrais ou faux : p = « le paiement est reçu », d = « le dossier est complet ».
 
-## L’essentiel
-Ce qu’on ne sait pas n’est pas faux : une question peut rester ouverte. Règle de Horn : si toutes les prémisses sont établies, la conclusion l’est.
+| Signe | Se lit |
+|---|---|
+| ¬p | non p |
+| p ∧ d | p et d |
+| p ∨ d | p ou d, ou les deux |
+| p → d | si p, alors d |
 
-## Déroulement
-1. Découvrir la situation et dire ce que l’on sait déjà (15 min).
-2. Chercher en petits groupes (25 min).
-3. Mettre en commun et formaliser (25 min).
-4. Faire l’activité, puis la transférer à un cas personnel (25 min).
+Une intention est **réalisable** si le contexte, les connaissances et les conditions peuvent être vrais ensemble.
 
-## Activité
-Règle : « diplôme et paiement ⇒ inscrit ». On sait : diplôme. Que conclure du paiement et de l’inscription ?
+## À retenir
+**Un nom par énoncé, puis des liens clairs.**
 
-## Application dans la vie quotidienne
-Démarches administratives, contrats. Choisissez un cas vécu et traitez-le avec la notion de la leçon.
+## Si quelqu’un te demande : « pourquoi écrire avec des symboles ? »
+Pour éviter les doubles sens et vérifier le raisonnement.
 
-## Compétences transversales
-Argumentation, honnêteté intellectuelle.
+## Que feras-tu ?
+Une consigne dit « badge ou code ». Peut-on utiliser les deux ? Que demandes-tu ?
 
-## Évaluation
-| Critère | Acquis | En cours | Non acquis |
-|---|---|---|---|
-| Comprendre la situation | | | |
-| Appliquer la notion | | | |
-| Justifier la réponse | | | |
+## Exercices résolus
 
-## Corrigé
-Les deux restent ouverts avec ces seules informations.
+**Exercice 1.** Traduis : « pas de paiement ».
+
+*Solution :* ¬p.
+
+**Exercice 2.** p est vrai, d est faux. Valeur de p ∧ d ?
+
+*Solution :* Faux.
+
+## Exercices à résoudre
+
+1. Traduis : « si payé et complet, alors inscrit ».
+2. p faux, d vrai : valeur de p ∨ d ?
+3. Écris une règle de ta maison.
+
+## Dans la vie quotidienne et compétences transversales
+Applique la leçon à une décision de famille, d’école ou de travail, en petit groupe. Tu exerces l’écoute, l’esprit critique, la coopération et l’expression claire.
+
+## Je m’évalue
+- Je peux l’expliquer avec mes propres mots.
+- Je peux résoudre un exercice sans aide.
+- Je peux l’appliquer à un cas vécu.

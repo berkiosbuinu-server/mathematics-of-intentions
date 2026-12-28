@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Logique intentionnelle et preuve — Formation</title>
+<title>Écrire une exigence avec précision — Formation</title>
 <meta name="author" content="Kionga Timothée Splane">
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
 <link rel="canonical" href="https://mathematics-of-intentions-ds1d.vercel.app/Formation/chapitre6/lecon1.html">
@@ -27,62 +27,66 @@
 </head>
 <body>
 <a class="skip" href="#contenu">Aller au contenu</a>
-<header class="top"><div class="w bar"><a class="brand" href="/">Mathématiques des Intentions</a><nav aria-label="Navigation principale"><a href="/">Accueil</a><a href="/livre.html">Le livre</a><a href="/auteur.html">L’auteur</a><a href="/formation.html" aria-current="page">Formation</a><a href="/faq.html">FAQ</a><a href="/citer.html">Citer</a><a href="/contact.html">Contact</a><a href="/en/">English</a></nav></div></header>
-<main id="contenu" class="w"><p><a href="/formation.html">← Formation</a> · <a href="lecon1.md" download>Télécharger (.md)</a></p><h1>Chapitre 6, leçon 1 : Logique intentionnelle et preuve</h1>
-<h2>Objectifs</h2>
-<p>À la fin de la leçon (environ 90 minutes), l’apprenant saura : distinguer connu, exclu et ouvert ; appliquer une règle.</p>
-<h2>Compétence visée</h2>
-<p>Justifier une conclusion par un raisonnement vérifiable.</p>
-<h2>Situation-problème</h2>
-<p>Un dossier d’inscription est-il complet ?</p>
-<h2>L’essentiel</h2>
-<p>Ce qu’on ne sait pas n’est pas faux : une question peut rester ouverte. Règle de Horn : si toutes les prémisses sont établies, la conclusion l’est.</p>
-<h2>Déroulement</h2>
-<ol>
-<li>Découvrir la situation et dire ce que l’on sait déjà (15 min).</li>
-<li>Chercher en petits groupes (25 min).</li>
-<li>Mettre en commun et formaliser (25 min).</li>
-<li>Faire l’activité, puis la transférer à un cas personnel (25 min).</li>
-</ol>
-<h2>Activité</h2>
-<p>Règle : « diplôme et paiement ⇒ inscrit ». On sait : diplôme. Que conclure du paiement et de l’inscription ?</p>
-<h2>Application dans la vie quotidienne</h2>
-<p>Démarches administratives, contrats. Choisissez un cas vécu et traitez-le avec la notion de la leçon.</p>
-<h2>Compétences transversales</h2>
-<p>Argumentation, honnêteté intellectuelle.</p>
-<h2>Évaluation</h2>
+<header class="top"><div class="w bar"><a class="brand" href="/">Mathématiques des Intentions</a><nav aria-label="Navigation principale"><a href="/">Accueil</a><a href="/livre.html">Le livre</a><a href="/auteur.html">L’auteur</a><a href="/formation.html">Formation</a><a href="/faq.html">FAQ</a><a href="/citer.html">Citer</a><a href="/contact.html">Contact</a><a href="/en/">English</a></nav></div></header>
+<main id="contenu" class="w"><p><a href="/formation.html">← Formation</a> · <a href="lecon1.md" download>Télécharger (.md)</a></p><h1>Chapitre 6, leçon 1 : Écrire une exigence avec précision</h1>
+<h2>Objectif et compétence</h2>
+<p>À la fin, tu sauras écrire une exigence avec des formules simples, et justifier ta réponse sur un cas réel.</p>
+<h2>Le saviez-vous ?</h2>
+<p>Deux phrases différentes peuvent être logiquement équivalentes.</p>
+<h2>Explication</h2>
+<p>On nomme des énoncés vrais ou faux : p = « le paiement est reçu », d = « le dossier est complet ».</p>
 <table>
 <thead>
 <tr>
-<th>Critère</th>
-<th>Acquis</th>
-<th>En cours</th>
-<th>Non acquis</th>
+<th>Signe</th>
+<th>Se lit</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Comprendre la situation</td>
-<td></td>
-<td></td>
-<td></td>
+<td>¬p</td>
+<td>non p</td>
 </tr>
 <tr>
-<td>Appliquer la notion</td>
-<td></td>
-<td></td>
-<td></td>
+<td>p ∧ d</td>
+<td>p et d</td>
 </tr>
 <tr>
-<td>Justifier la réponse</td>
-<td></td>
-<td></td>
-<td></td>
+<td>p ∨ d</td>
+<td>p ou d, ou les deux</td>
+</tr>
+<tr>
+<td>p → d</td>
+<td>si p, alors d</td>
 </tr>
 </tbody>
 </table>
-<h2>Corrigé</h2>
-<p>Les deux restent ouverts avec ces seules informations.</p></main>
+<p>Une intention est <strong>réalisable</strong> si le contexte, les connaissances et les conditions peuvent être vrais ensemble.</p>
+<h2>À retenir</h2>
+<p><strong>Un nom par énoncé, puis des liens clairs.</strong></p>
+<h2>Si quelqu’un te demande : « pourquoi écrire avec des symboles ? »</h2>
+<p>Pour éviter les doubles sens et vérifier le raisonnement.</p>
+<h2>Que feras-tu ?</h2>
+<p>Une consigne dit « badge ou code ». Peut-on utiliser les deux ? Que demandes-tu ?</p>
+<h2>Exercices résolus</h2>
+<p><strong>Exercice 1.</strong> Traduis : « pas de paiement ».</p>
+<p><em>Solution :</em> ¬p.</p>
+<p><strong>Exercice 2.</strong> p est vrai, d est faux. Valeur de p ∧ d ?</p>
+<p><em>Solution :</em> Faux.</p>
+<h2>Exercices à résoudre</h2>
+<ol>
+<li>Traduis : « si payé et complet, alors inscrit ».</li>
+<li>p faux, d vrai : valeur de p ∨ d ?</li>
+<li>Écris une règle de ta maison.</li>
+</ol>
+<h2>Dans la vie quotidienne et compétences transversales</h2>
+<p>Applique la leçon à une décision de famille, d’école ou de travail, en petit groupe. Tu exerces l’écoute, l’esprit critique, la coopération et l’expression claire.</p>
+<h2>Je m’évalue</h2>
+<ul>
+<li>Je peux l’expliquer avec mes propres mots.</li>
+<li>Je peux résoudre un exercice sans aide.</li>
+<li>Je peux l’appliquer à un cas vécu.</li>
+</ul></main>
 <footer><div class="w">
 <p><strong>Mathématiques des Intentions</strong> · Kionga Timothée Splane · <a href="mailto:mathematiquesdesintentions@gmail.com">mathematiquesdesintentions@gmail.com</a></p>
 <p><a href="/sitemap.xml">Plan du site (sitemap)</a> · <a href="/llms.txt">llms.txt</a> · <a href="/citer.html">Citer</a> · <a href="/contact.html">Contact</a></p>

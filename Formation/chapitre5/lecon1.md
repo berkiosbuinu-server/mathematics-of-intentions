@@ -1,38 +1,43 @@
-# Chapitre 5, leçon 1 : Probabilités et incertitude
+# Chapitre 5, leçon 1 : Quelle chance de réussir ?
 
-## Objectifs
-À la fin de la leçon (environ 90 minutes), l’apprenant saura : estimer une probabilité ; la réviser avec Bayes.
+## Objectif et compétence
+À la fin, tu sauras calculer une probabilité de satisfaction, et justifier ta réponse sur un cas réel.
 
-## Compétence visée
-Décider en tenant compte de l’incertitude.
+## Le saviez-vous ?
+La probabilité n’est pas dans l’intention : il faut dire d’où elle vient.
 
-## Situation-problème
-Le ciel est couvert : faut-il maintenir une activité en plein air ?
+## Explication
+La chance que les exigences soient remplies, sachant le contexte et les faits, est **s = p(Adm) / p(Pos)**. Ajouter une condition ne peut pas l’augmenter. Ajouter un fait peut la faire monter ou baisser.
 
-## L’essentiel
-Une observation révise la probabilité : P(H|O) = P(O|H) P(H) / P(O).
+## À retenir
+**s = p(Adm) / p(Pos).**
 
-## Déroulement
-1. Découvrir la situation et dire ce que l’on sait déjà (15 min).
-2. Chercher en petits groupes (25 min).
-3. Mettre en commun et formaliser (25 min).
-4. Faire l’activité, puis la transférer à un cas personnel (25 min).
+## Si quelqu’un te demande : « quelle est la chance que ça marche ? »
+Voici le calcul et les données sur lesquelles il repose.
 
-## Activité
-P(pluie)=0,3 ; P(nuages|pluie)=0,9 ; P(nuages|pas de pluie)=0,2. Calculez P(pluie|nuages).
+## Que feras-tu ?
+On te donne « 90 % » sans source. Que demandes-tu ?
 
-## Application dans la vie quotidienne
-Météo, santé, transport. Choisissez un cas vécu et traitez-le avec la notion de la leçon.
+## Exercices résolus
 
-## Compétences transversales
-Prudence, esprit critique, lecture de données.
+**Exercice 1.** Quatre états de même chance ; Sat = {1,2} ; Pos = les quatre. Calcule s.
 
-## Évaluation
-| Critère | Acquis | En cours | Non acquis |
-|---|---|---|---|
-| Comprendre la situation | | | |
-| Appliquer la notion | | | |
-| Justifier la réponse | | | |
+*Solution :* 1/2.
 
-## Corrigé
-0,27 / (0,27 + 0,14) ≈ 0,66.
+**Exercice 2.** On apprend que Pos = {2,3,4}. Calcule s.
+
+*Solution :* 1/3.
+
+## Exercices à résoudre
+
+1. Pos = {1,2,3}, Sat = {1,2}, états égaux : s ?
+2. Peut-on avoir s = 0 avec Adm vide ?
+3. Estime une chance dans ta vie et cite ta source.
+
+## Dans la vie quotidienne et compétences transversales
+Applique la leçon à une décision de famille, d’école ou de travail, en petit groupe. Tu exerces l’écoute, l’esprit critique, la coopération et l’expression claire.
+
+## Je m’évalue
+- Je peux l’expliquer avec mes propres mots.
+- Je peux résoudre un exercice sans aide.
+- Je peux l’appliquer à un cas vécu.
