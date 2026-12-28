@@ -1,38 +1,56 @@
-# Chapitre 1, leçon 1 : L’intention comme objet mathématique
+# Chapitre 1, leçon 1 : Qu’est-ce qu’une intention ?
 
-## Objectifs
-À la fin de la leçon (environ 90 minutes), l’apprenant saura : nommer les six composantes ; calculer les états admissibles.
+## Objectif et compétence
+À la fin, tu sauras décrire une demande avec six éléments, et justifier ta réponse sur un cas réel.
 
-## Compétence visée
-Modéliser une demande sous la forme I = (A, E, C, D, K, R).
+## Le saviez-vous ?
+Le livre traite l’intention comme un objet : on peut l’étudier sans savoir qui la porte.
 
-## Situation-problème
-Une étudiante veut une formation du soir à 500 USD au plus.
+## Explication
+Une intention s’écrit avec six éléments : I = (A, E, C, D, K, R). Pose six questions.
 
-## L’essentiel
-Actions A, entités E, contexte C, conditions D, connaissances K, relations R. Adm(I) = Pos(I) ∩ Sat(I) ; I est réalisable si Adm(I) n’est pas vide.
+| Question | Élément |
+|---|---|
+| Que veut-on faire ? | A : les actions |
+| Sur quoi, sur qui ? | E : les entités |
+| Dans quelle situation ? | C : le contexte |
+| Qu’exige-t-on ? | D : les conditions |
+| Que tient-on pour vrai ? | K : les connaissances |
+| Quels liens ? | R : les relations |
 
-## Déroulement
-1. Découvrir la situation et dire ce que l’on sait déjà (15 min).
-2. Chercher en petits groupes (25 min).
-3. Mettre en commun et formaliser (25 min).
-4. Faire l’activité, puis la transférer à un cas personnel (25 min).
+Il faut au moins une action et une entité, et chaque action doit pouvoir s’appliquer à une entité.
 
-## Activité
-w1 : 400 USD, soir ; w2 : 700 USD, soir ; w3 : 300 USD, journée. La formation de w2 est complète. Trouvez Adm(I).
+**Condition ou connaissance ?** Si tu peux décider d’y renoncer, c’est une condition. Si une observation peut le démentir, c’est une connaissance. Si cela reste vrai pour toutes les intentions étudiées, c’est le contexte.
 
-## Application dans la vie quotidienne
-Choisir une école, un logement ou un forfait. Choisissez un cas vécu et traitez-le avec la notion de la leçon.
+## À retenir
+**Six questions, six éléments. Une condition se choisit ; une connaissance se vérifie.**
 
-## Compétences transversales
-Analyse, expression précise, esprit critique.
+## Si quelqu’un te demande : « c’est quoi une intention, ici ? »
+C’est une demande bien décrite : ce qu’on fait, sur quoi, dans quelle situation, avec quelles exigences, quels faits et quels liens.
 
-## Évaluation
-| Critère | Acquis | En cours | Non acquis |
-|---|---|---|---|
-| Comprendre la situation | | | |
-| Appliquer la notion | | | |
-| Justifier la réponse | | | |
+## Que feras-tu ?
+Ton ami dit : « Trouve-moi un bon logement. » Quelles questions lui poses-tu pour remplacer « bon » par des conditions vérifiables ?
 
-## Corrigé
-Pos = {w1, w3} ; Sat = {w1} ; Adm = {w1}.
+## Exercices résolus
+
+**Exercice 1.** Modélise : « livrer des vaccins au centre avant vendredi, le pont est fermé ».
+
+*Solution :* A = {livrer} ; E = {vaccins, centre} ; C : la semaine en cours ; D = {avant vendredi} ; K = {pont fermé} ; R = {(destinés à, vaccins, centre)}.
+
+**Exercice 2.** « Peindre » ne s’applique qu’à un mur. Peut-on avoir A = {peindre} et E = {patient} ?
+
+*Solution :* Non : l’action ne s’applique à aucune entité de E.
+
+## Exercices à résoudre
+
+1. Modélise : « acheter un téléphone à moins de 100 USD ».
+2. « Je n’ai que 50 USD en poche » : condition ou connaissance ? Justifie.
+3. Modélise un projet de ta semaine.
+
+## Dans la vie quotidienne et compétences transversales
+Applique la leçon à une décision de famille, d’école ou de travail, en petit groupe. Tu exerces l’écoute, l’esprit critique, la coopération et l’expression claire.
+
+## Je m’évalue
+- Je peux l’expliquer avec mes propres mots.
+- Je peux résoudre un exercice sans aide.
+- Je peux l’appliquer à un cas vécu.
